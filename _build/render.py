@@ -12,11 +12,11 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[1]
 BUILD = Path(__file__).resolve().parent
 TEMPLATE = BUILD / "template.html"
 APPS_JSON = BUILD / "apps.json"
-OUT_ROOT = ROOT / "stage" / "privacy"
+OUT_ROOT = ROOT
 
 SCOPE_P1 = (
     "<p>This Privacy Policy applies to the {app} Android application (the \u201cApp\u201d), "
